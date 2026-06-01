@@ -1,0 +1,25 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+Lab4
+        Width="600" Height="400"
+        Title="Device Manager">
+
+    <StackPanel Margin="20" Spacing="10">
+
+        <TextBox x:Name="BrandBox" Watermark="Brand"/>
+
+        <ComboBox x:Name="TypeBox">
+            <ComboBoxItem Content="Monitor"/>
+            <ComboBoxItem Content="Mouse"/>
+        </ComboBox>
+
+        <Button Content="Add" Click="Add_Click"/>
+
+        <TextBox x:Name="SearchBox" Watermark="Search"/>
+        <Button Content="Search" Click="Search_Click"/>
+
+        <ListBox x:Name="DeviceList"/>
+
+    </StackPanel>
+
+</Window>
